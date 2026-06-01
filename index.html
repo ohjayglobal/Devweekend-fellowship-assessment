@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tip Calculator & Bill Splitter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>Tip Calculator</h1>
+      <p>Calculate your tip and split the bill easily.</p>
+    </header>
+
+    <div class="calculator-card">
+      <section class="inputs-section">
+        
+        <!-- Bill Input -->
+        <div class="input-group">
+          <div class="input-header">
+            <label for="bill-amount">Bill Amount</label>
+            <span class="error-msg" id="bill-error" aria-live="polite"></span>
+          </div>
+          <div class="input-wrapper">
+            <span class="currency-symbol">$</span>
+            <input type="number" id="bill-amount" placeholder="0.00" min="0" step="0.01" autocomplete="off">
+          </div>
+        </div>
+
+        <!-- Tip Percentage -->
+        <div class="input-group">
+          <div class="input-header">
+            <label>Select Tip %</label>
+            <span class="error-msg" id="tip-error" aria-live="polite"></span>
+          </div>
+          <div class="tip-grid">
+            <button class="tip-btn" data-tip="10">10%</button>
+            <button class="tip-btn" data-tip="15">15%</button>
+            <button class="tip-btn" data-tip="20">20%</button>
+            <button class="tip-btn" data-tip="25">25%</button>
+            <button class="tip-btn" data-tip="50">50%</button>
+            <input type="number" id="custom-tip" class="custom-tip-input" placeholder="Custom" min="0" max="100" autocomplete="off">
+          </div>
+        </div>
+
+        <!-- Number of People -->
+        <div class="input-group">
+          <div class="input-header">
+            <label for="people-count">Number of People</label>
+            <span class="error-msg" id="people-error" aria-live="polite"></span>
+          </div>
+          <div class="input-wrapper">
+            <svg class="person-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            <input type="number" id="people-count" placeholder="1" min="1" step="1" autocomplete="off">
+          </div>
+        </div>
+
+      </section>
+
+      <section class="results-section">
+        <div class="result-row">
+          <div class="result-label">
+            <h3>Tip Amount</h3>
+            <p>/ person</p>
+          </div>
+          <div class="result-value" id="tip-per-person">$0.00</div>
+        </div>
+        
+        <div class="result-row">
+          <div class="result-label">
+            <h3>Total</h3>
+            <p>/ person</p>
+          </div>
+          <div class="result-value" id="total-per-person">$0.00</div>
+        </div>
+
+        <button id="reset-btn" class="reset-btn" disabled>Reset</button>
+      </section>
+    </div>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>
