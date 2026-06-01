@@ -1,0 +1,13 @@
+{
+  "name": "tip-calculator",
+  "version": "1.0.0",
+  "description": "A modern, responsive, and beautifully designed single-screen web app to calculate tips and split bills effortlessly.",
+  "main": "script.js",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
